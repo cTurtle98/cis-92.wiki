@@ -1,7 +1,7 @@
 Welcome to the cis-92 wiki!
 
 full production deployment commands
-```CONSOLE
+```ShellSession
 
 $ #kubectl apply -f deployment/postgres-pvc.yaml
 $ #kubectl apply -f deployment/postgres-pod.yaml
