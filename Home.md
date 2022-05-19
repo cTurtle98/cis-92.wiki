@@ -3,12 +3,12 @@ Welcome to the cis-92 wiki!
 full production deployment commands
 ```ShellSession
 
- #kubectl apply -f deployment/postgres-pvc.yaml
- #kubectl apply -f deployment/postgres-pod.yaml
- #kubectl apply -f deployment/postgres-service.yaml
+ kubectl apply -f deployment/postgres-pvc.yaml
+ kubectl apply -f deployment/postgres-pod.yaml
+ kubectl apply -f deployment/postgres-service.yaml
 
 helm repo add bitnami https://charts.bitnami.com/bitnami
-helm install helm-postgres bitnami/postgres --values deployment/values-postgres.yaml --debug --dry-run
+#helm install helm-postgres bitnami/postgres --values deployment/values-postgres.yaml --debug --dry-run
 
 kubectl apply -f deployment/mysite-deployment.yaml
 kubectl apply -f deployment/mysite-service.yaml
