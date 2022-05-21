@@ -7,10 +7,11 @@ full production deployment commands
  kubectl apply -f deployment/postgres-pod.yaml
  kubectl apply -f deployment/postgres-service.yaml
 
-helm repo add bitnami https://charts.bitnami.com/bitnami
+#helm repo add bitnami https://charts.bitnami.com/bitnami
 #helm install helm-postgres bitnami/postgres --values deployment/values-postgres.yaml --debug --dry-run
 
-kubectl apply -f deployment/mysite-deployment.yaml
+kubectl apply -f deployment/mysite-pvc.yaml
+kubectl apply -f deployment/mysite-pod.yaml
 kubectl apply -f deployment/mysite-service.yaml
 
 kubectl apply -f deployment/ingress.yaml
